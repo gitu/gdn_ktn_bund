@@ -16,7 +16,7 @@
       },
       "mode": "absolut",
       "source": "STATPOP (BFS), px-x-0102010000_101, Stichtag 31.12.",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -136,7 +136,7 @@
       },
       "mode": "absolut",
       "source": "STATPOP (BFS), px-x-0102010000_101, Stichtag 31.12.",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -256,7 +256,7 @@
       },
       "mode": "absolut",
       "source": "STATPOP (BFS), px-x-0102010000_101, Stichtag 31.12.",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -376,7 +376,7 @@
       },
       "mode": "absolut",
       "source": "STATPOP (BFS), px-x-0102010000_101, Stichtag 31.12.",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -496,7 +496,7 @@
       },
       "mode": "absolut",
       "source": "STATPOP (BFS), px-x-0102010000_101, Stichtag 31.12.",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -696,7 +696,7 @@
       },
       "mode": "per_capita",
       "source": "STATENT (BFS), px-x-0602010000_102, Referenzperiode Dezember",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -808,7 +808,7 @@
       },
       "mode": "absolut",
       "source": "STATENT (BFS), px-x-0602010000_102, Referenzperiode Dezember",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -920,7 +920,7 @@
       },
       "mode": "absolut",
       "source": "STATENT (BFS), px-x-0602010000_102, Referenzperiode Dezember",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -1032,7 +1032,7 @@
       },
       "mode": "absolut",
       "source": "STATENT (BFS), px-x-0602010000_102, Referenzperiode Dezember",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -1144,7 +1144,7 @@
       },
       "mode": "absolut",
       "source": "STATENT (BFS), px-x-0602010000_102, Referenzperiode Dezember",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -1256,7 +1256,7 @@
       },
       "mode": "absolut",
       "source": "STATENT (BFS), px-x-0602010000_102, Referenzperiode Dezember",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
@@ -1368,7 +1368,7 @@
       },
       "mode": "absolut",
       "source": "Strassenlänge ohne Nationalstrassen (BFS), ts-x-11.03.01.07",
-      "lastUpdate": "2026-11-07",
+      "lastUpdate": "2026-12-03",
       "dataFormat": {
         "type": "csv",
         "delimiter": ";",
